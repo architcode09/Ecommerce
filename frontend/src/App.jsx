@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import axios from "axios";
 
-const API = import.meta.env.VITE_API_URL || "http://localhost:5005/api";
+const API = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
 
 const s = {
   header: { background: "#2c3e50", color: "#fff", padding: "16px 40px", display: "flex", justifyContent: "space-between", alignItems: "center" },

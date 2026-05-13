@@ -15,7 +15,7 @@ app.use(express.json());
 
 // MongoDB Connection
 mongoose
-  .connect(process.env.MONGO_URI)
+  .connect(process.env.MONGODB_URI || process.env.MONGO_URI)
   .then(() => {
     console.log("MongoDB Connected");
     seedProducts();
@@ -90,7 +90,7 @@ app.get("*", (req, res) => {
 });
 
 // Server Port
-const PORT = process.env.PORT || 5005;
+const PORT = process.env.PORT || 5000;
 
 app.listen(PORT, "0.0.0.0", () => {
   console.log(`Server running on port ${PORT}`);
